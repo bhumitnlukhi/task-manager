@@ -1,0 +1,54 @@
+/// User model representing authenticated user data
+class UserModel {
+  final String uid;
+  final String email;
+  final String? displayName;
+  final DateTime createdAt;
+
+  UserModel({
+    required this.uid,
+    required this.email,
+    this.displayName,
+    required this.createdAt,
+  });
+
+  /// Creates UserModel from JSON
+  factory UserModel.fromJson(Map<String, dynamic> json) {
+    return UserModel(
+      uid: json['uid'] ?? '',
+      email: json['email'] ?? '',
+      displayName: json['displayName'],
+      createdAt: DateTime.parse(json['createdAt'] ?? DateTime.now().toIso8601String()),
+    );
+  }
+
+  /// Converts UserModel to JSON
+  Map<String, dynamic> toJson() {
+    return {
+      'uid': uid,
+      'email': email,
+      'displayName': displayName,
+      'createdAt': createdAt.toIso8601String(),
+    };
+  }
+
+  /// Creates a copy of UserModel with updated fields
+  UserModel copyWith({
+    String? uid,
+    String? email,
+    String? displayName,
+    DateTime? createdAt,
+  }) {
+    return UserModel(
+      uid: uid ?? this.uid,
+      email: email ?? this.email,
+      displayName: displayName ?? this.displayName,
+      createdAt: createdAt ?? this.createdAt,
+    );
+  }
+
+  @override
+  String toString() {
+    return 'UserModel(uid: $uid, email: $email, displayName: $displayName)';
+  }
+}
