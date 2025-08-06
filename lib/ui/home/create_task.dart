@@ -29,7 +29,7 @@ class _CreateTaskState extends ConsumerState<CreateTask> {
       taskWatch.disposeController(isNotify:  true);
       if(widget.taskId != null) {
         ///for edit task
-        taskWatch.prefilledData(widget.taskId);
+        taskWatch.prefilledData(widget.taskId ?? '');
       }
     });
   }

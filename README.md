@@ -23,7 +23,33 @@ A simple Task Management mobile app built with Flutter using Firebase Authentica
 - Flutter 3.32
 - Firebase project with Email/Password Auth enabled
 
-### 🔨 Steps
+### 🔨 Included
 
-1. **Clone the repository:**
+1. **Login with Firebase:**
+2. Register and saved in firebase
+3. Create Task 
+4. CRUD operation of Task 
+5. stored in local
+
+### 🔨 Remaining
+1. sync and add data in firebase firestore
+2. Push notification on due task
+3. background sync
+
+# 📸 App Screenshots
+### Language Screen
+![Login Screen](assets/screenshots/login.jpg)
+
+### Register Screen
+![Register Screen](assets/screenshots/register.jpg)
+
+### Home Dashboard
+![Home Dashboard](assets/screenshots/task_list.jpg)
+
+### Task List
+![Task List](assets/screenshots/added_task.jpg)
+
+### Delete Task
+![Delete](assets/screenshots/delete_task.jpeg)
+
    

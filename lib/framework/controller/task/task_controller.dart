@@ -14,14 +14,12 @@ class TaskController extends ChangeNotifier {
       titleController.clear();
       descriptionController.clear();
       selectedDueDate = null;
-      filteredTasks = [];
-      allTasks = [];
       notifyListeners();
     }
   }
 
   ///for edit task
-  void prefilledData(String? taskUuid) {
+  void prefilledData(String taskUuid) {
     TaskModel task = allTasks.firstWhere((task) => task.id == taskUuid);
     if(task != null){
       titleController.text = task.title;
